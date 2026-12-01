@@ -128,6 +128,27 @@
     gap: 25px;
   }
 
+  /* Rock Capital logo (shown white on the navy footer) above the brokerage licence */
+  .footer-brokerage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .footer-brokerage-note {
+    margin-top: -4px;
+    font-size: 0.78rem;
+  }
+
+  .footer-brokerage-logo {
+    display: block;
+    width: 150px;
+    height: auto;
+    filter: brightness(0) invert(1);
+    opacity: 0.85;
+  }
+
   .disclaimer {
     font-size: 0.75rem;
     line-height: 1.6;
@@ -286,12 +307,15 @@
           <a href="/terms/" class="footer-policy-link">Terms of Use</a>
         </div>
       </div>
-      <p style="margin: 0;">{{ site.brokerage }} | Brokerage Licence #13119</p>
+      <div class="footer-brokerage">
+        <img class="footer-brokerage-logo" src="/assets/rock-capital-grey.webp" alt="Rock Capital Mortgage" width="800" height="215" loading="lazy" decoding="async">
+        <span>{{ site.brokerageLicense }}</span>
+        <span class="footer-brokerage-note">Each office independently owned and operated.</span>
+      </div>
     </div>
 
     <div class="disclaimer">
-      Dominion Lending Centres is a national mortgage brokerage and leasing company with more than 2,000 members
-      offering free expert advice across Canada. {{ site.brokerage }} ({{ site.brokerageLicense }}). {{ site.license }}.
+      {{ site.name }}, {{ site.title }}. {{ site.brokerage }} ({{ site.brokerageLicense }}). {{ site.license }}.
     </div>
     <div style="text-align: center; margin-top: 20px; font-size: 0.75rem; color: #4a5568;">
       Design and Development by <a href="https://chastech.ca" target="_blank" rel="noopener noreferrer" class="footer-policy-link" style="font-size: inherit;">ChasTech Inc.</a>

@@ -1,7 +1,7 @@
 {
   "name": "Carole Ann Bryant, Mortgage Broker",
   "short_name": "Carole Bryant",
-  "description": "Licensed mortgage broker with Dominion Lending Centres Mortgages On Point.",
+  "description": "Licensed mortgage broker with The Mortgage Centre.",
   "start_url": "/",
   "icons": [
     { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },

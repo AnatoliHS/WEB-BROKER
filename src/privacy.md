@@ -1,14 +1,14 @@
 ---
 layout: policy.njk
 title: Privacy Policy
-description: How Carole Ann Bryant and Dominion Lending Centres collect, use and protect your personal information.
+description: How Carole Ann Bryant and The Mortgage Centre collect, use and protect your personal information.
 ---
 
 <section style="padding: 160px 20px 100px; max-width: 900px; margin: 0 auto;">
     <h1 style="font-family: 'Teodor', var(--font-serif); font-size: clamp(2.5rem, 5vw, 4rem); color: var(--primary-color); margin-bottom: 40px; line-height: 1.1;">Privacy Policy</h1>
     
     <div style="line-height: 1.8; color: var(--text-light); font-size: 1.1rem; display: flex; flex-direction: column; gap: 30px;">
-        <p>Dominion Lending Centres Inc. is committed to providing you with excellent service and maintaining a high level of security and respect for your right to privacy. (In this policy, “DLC” or “Dominion Lending Centres” means Dominion Lending Centres Inc.)</p>
+        <p>The Mortgage Centre is committed to providing you with excellent service and maintaining a high level of security and respect for your right to privacy. (In this policy, “we”, “us” or “our” means The Mortgage Centre)</p>
 
         <div>
             <h2 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 15px;">Overview</h2>
@@ -16,7 +16,7 @@ description: How Carole Ann Bryant and Dominion Lending Centres collect, use and
         </div>
 
         <div>
-            <h2 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 15px;">What Personal Information Does Dominion Lending Centres Inc. Collect Online?</h2>
+            <h2 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 15px;">What Personal Information Does The Mortgage Centre Collect Online?</h2>
             <p>We may collect personal information about you from the information you provide to us when you fill out an application or other forms on our site. We may also receive personal information about you from consumer reporting agencies, your transactions with us, our affiliates or others. This information may include:</p>
             <p style="font-weight: 600; margin-top: 10px; color: var(--primary-color);">Financial Information, Name, Address, Social Security Number, Account Numbers, Telephone Number, or Email Address.</p>
         </div>
@@ -33,7 +33,7 @@ description: How Carole Ann Bryant and Dominion Lending Centres collect, use and
         </div>
 
         <div>
-            <h2 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 15px;">Does Dominion Lending Centres Inc. Use Cookies or Other Online Technologies to Collect Information About Me?</h2>
+            <h2 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 15px;">Does The Mortgage Centre Use Cookies or Other Online Technologies to Collect Information About Me?</h2>
             <p>Some of our web sites may make use of “cookie” technology to measure site activity and to customize information to your personal tastes. A cookie is an element of data that a web site can send to your browser, which may then store the cookie on your hard drive. So, when you come back to visit us again, we can tailor information to suit your individual preferences. The goal is to save you time and provide you with a more meaningful visit.</p>
             <p>When you visit our site, we may collect and store information about your visit. This information may include the time and length of your visit, the pages you view on our site, the last site you visited before coming to ours, and the name of your internet service provider. We use this data on an aggregate basis to measure site activity, and on an individual basis to make the site more useful and provide information that may be of interest to you.</p>
         </div>
@@ -46,7 +46,7 @@ description: How Carole Ann Bryant and Dominion Lending Centres collect, use and
 
         <div>
             <h2 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 15px;">Do You Share Personal Information About Me?</h2>
-            <p>In certain circumstances, we may share information about you with other companies so that we may provide you with the products and services you have requested. We may share information about you with our suppliers and service providers for their use in providing services, or within the Dominion Lending Centres Inc. family for market research and marketing purposes as allowed by law. Also, we may share information about you with credit reporting agencies when you complete an online form or application.</p>
+            <p>In certain circumstances, we may share information about you with other companies so that we may provide you with the products and services you have requested. We may share information about you with our suppliers and service providers for their use in providing services, or within The Mortgage Centre network for market research and marketing purposes as allowed by law. Also, we may share information about you with credit reporting agencies when you complete an online form or application.</p>
             <p>Any company with which we share information about you for the above purposes is contractually required to comply with confidentiality standards. We do not sell information about you to anyone.</p>
         </div>
 
@@ -57,10 +57,10 @@ description: How Carole Ann Bryant and Dominion Lending Centres collect, use and
 
         <div style="background: #f8fafc; padding: 40px; border-radius: 8px; border-left: 4px solid var(--accent-color);">
             <h2 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 15px;">Contact Information</h2>
-            <p style="margin-bottom: 10px;">Dominion Lending Centres Inc.</p>
-            <p style="margin-bottom: 10px;">2215 Coquitlam Avenue</p>
-            <p style="margin-bottom: 10px;">Port Coquitlam, BC V3B 1J6</p>
-            <p>Telephone: 1-888-806-8080</p>
+            <p style="margin-bottom: 10px;">{{ site.name }}, {{ site.brokerage }} ({{ site.brokerageLicense }})</p>
+            <p style="margin-bottom: 10px;">{{ site.address }}</p>
+            <p style="margin-bottom: 10px;">Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+            <p>Telephone: {{ site.phone }}</p>
         </div>
 
         <p style="font-size: 0.9rem; color: #94a3b8; font-style: italic;">Effective Date: January 1st, 2006. Last updated to comply with CASL (July 1, 2014).</p>

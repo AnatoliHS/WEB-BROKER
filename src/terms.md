@@ -1,7 +1,7 @@
 ---
 layout: policy.njk
 title: Terms of Use
-description: Terms and conditions for using the Carole Ann Bryant, Dominion Lending Centres mortgage broker website.
+description: Terms and conditions for using the Carole Ann Bryant mortgage broker website (The Mortgage Centre).
 ---
 
 <section style="padding: 160px 20px 100px; max-width: 900px; margin: 0 auto;">
@@ -10,7 +10,7 @@ description: Terms and conditions for using the Carole Ann Bryant, Dominion Lend
     <div style="line-height: 1.8; color: var(--text-light); font-size: 1.1rem; display: flex; flex-direction: column; gap: 30px;">
         <p>Please read this agreement (“Agreement”) carefully before accessing or using this web site (“Site”). By accessing or using the Site, you agree to be bound by this Agreement.</p>
 
-        <p>Dominion Lending Centres Inc. and its suppliers provide the information and services on this Site to you, the user, conditioned on your acceptance without modification of the terms, conditions and notices contained herein. Your use of this site constitutes your agreement to all such terms, conditions and notices.</p>
+        <p>The Mortgage Centre and its suppliers provide the information and services on this Site to you, the user, conditioned on your acceptance without modification of the terms, conditions and notices contained herein. Your use of this site constitutes your agreement to all such terms, conditions and notices.</p>
 
         <div>
             <h2 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 15px;">Personal and Non-Commercial Use Limitation</h2>
@@ -19,12 +19,12 @@ description: Terms and conditions for using the Carole Ann Bryant, Dominion Lend
 
         <div>
             <h2 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 15px;">Proprietary Rights</h2>
-            <p>All materials on this Site (as well as the organization and layout of the Site) are owned and copyrighted or licenced by Dominion Lending Centres Inc. and, its affiliates or its suppliers. Copyright Dominion Lending Centres Inc., 2006. All rights reserved.</p>
+            <p>All materials on this Site (as well as the organization and layout of the Site) are owned and copyrighted or licenced by The Mortgage Centre and, its affiliates or its suppliers. Copyright The Mortgage Centre. All rights reserved.</p>
         </div>
 
         <div>
             <h2 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 15px;">No Unlawful or Prohibited Use</h2>
-            <p>As a condition of your use of this Site, you warrant to Dominion Lending Centres Inc., that you will not use this Site for any purpose that is unlawful or prohibited by these terms, conditions, and notices. If you violate any of these terms, your permission to use the Site automatically terminates.</p>
+            <p>As a condition of your use of this Site, you warrant to The Mortgage Centre, that you will not use this Site for any purpose that is unlawful or prohibited by these terms, conditions, and notices. If you violate any of these terms, your permission to use the Site automatically terminates.</p>
         </div>
 
         <div>
@@ -34,12 +34,12 @@ description: Terms and conditions for using the Carole Ann Bryant, Dominion Lend
 
         <div>
             <h2 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 15px;">Indemnification</h2>
-            <p>You agree to indemnify, defend and hold harmless Dominion Lending Centres Inc., its affiliates and suppliers from any liability, loss, claim and expense (including attorney’s reasonable fees) related to your violation of this Agreement.</p>
+            <p>You agree to indemnify, defend and hold harmless The Mortgage Centre, its affiliates and suppliers from any liability, loss, claim and expense (including attorney’s reasonable fees) related to your violation of this Agreement.</p>
         </div>
 
         <div>
             <h2 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 15px;">Links to Third Party Sites</h2>
-            <p>Outside Links – While on this web site, you may be led to other web sites operated by parties other than Dominion Lending Centres Inc., or its affiliates. Inclusion of hyperlinks by Dominion Lending Centres Inc., to web sites does not imply any endorsement of the material on such web sites or any association with their operators.</p>
+            <p>Outside Links – While on this web site, you may be led to other web sites operated by parties other than The Mortgage Centre, or its affiliates. Inclusion of hyperlinks by The Mortgage Centre, to web sites does not imply any endorsement of the material on such web sites or any association with their operators.</p>
         </div>
 
         <div>
