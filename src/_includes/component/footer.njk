@@ -128,7 +128,7 @@
     gap: 25px;
   }
 
-  /* Rock Capital logo (shown white on the navy footer) above the brokerage licence */
+  /* The Mortgage Centre and Rock Capital logos (shown white on the navy footer) above the brokerage licence */
   .footer-brokerage {
     display: flex;
     flex-direction: column;
@@ -139,6 +139,11 @@
   .footer-brokerage-note {
     margin-top: -4px;
     font-size: 0.78rem;
+  }
+
+  .footer-brokerage .footer-mcc-logo {
+    width: 190px;
+    margin-bottom: 8px;
   }
 
   .footer-brokerage-logo {
@@ -308,6 +313,7 @@
         </div>
       </div>
       <div class="footer-brokerage">
+        <img class="footer-brokerage-logo footer-mcc-logo" src="/assets/mcc-logo-grey.webp" alt="The Mortgage Centre" width="1600" height="358" loading="lazy" decoding="async">
         <img class="footer-brokerage-logo" src="/assets/rock-capital-grey.webp" alt="Rock Capital Mortgage" width="800" height="215" loading="lazy" decoding="async">
         <span>{{ site.brokerageLicense }}</span>
         <span class="footer-brokerage-note">Each office independently owned and operated.</span>
